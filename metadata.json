@@ -1,0 +1,8 @@
+{
+  "name": "Code & Firmware Studio Pro",
+  "description": "منصة احترافية متقدمة لتحليل وتفكيك واستخراج وتنفيذ وتصدير الأكواد البرمجية والملفات الثنائية وسجلات الفيرموير",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
